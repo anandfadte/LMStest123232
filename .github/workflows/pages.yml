@@ -4,7 +4,6 @@ on:
   push:
     branches:
       - main
-      - anandfadte-github-pages-deployment
   workflow_dispatch:
 
 permissions:
